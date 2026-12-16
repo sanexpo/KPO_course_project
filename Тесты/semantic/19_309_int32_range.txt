@@ -1,0 +1,7 @@
+func int32 demo() do
+    return 2147483647 + 1;
+done
+
+func int16 main() do
+    return 0;
+done

@@ -1,0 +1,1 @@
+func int16 main() do|return str_compare("one", 2);|done|

@@ -1,0 +1,6 @@
+func int16 work(dec value) do
+    return 0;
+done
+func int16 main() do
+    return 0;
+done

@@ -1,0 +1,1 @@
+func int16 take(dec int16 str_compare) do|return str_compare;|done|func int16 main() do|return 0;|done|

@@ -1,0 +1,8 @@
+func int16 demo() do
+    dec int16 hidden = 1;
+    return hidden;
+done
+
+func int16 main() do
+    return hidden;
+done

@@ -1,0 +1,4 @@
+func int16 main() do
+    dec char value = 'ab';
+    return 0;
+done

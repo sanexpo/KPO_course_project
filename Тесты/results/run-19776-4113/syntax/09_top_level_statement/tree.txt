@@ -1,0 +1,3 @@
+Шаг : Правило             Входная лента                 Стек               
+0   : TNS_NORULECHAIN/NS_NORULE
+1   : ------>NS_NORULE    

@@ -1,0 +1,6 @@
+func int16 main() do
+    is (t) do done otherwise
+        print[1];
+    done
+    return 0;
+done

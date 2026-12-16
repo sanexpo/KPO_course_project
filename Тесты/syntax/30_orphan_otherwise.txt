@@ -1,0 +1,4 @@
+func int16 main() do
+    otherwise do done
+    return 0;
+done

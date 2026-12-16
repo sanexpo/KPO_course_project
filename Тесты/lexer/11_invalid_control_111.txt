@@ -1,0 +1,4 @@
+func int16 main() do
+    print["ab"];
+    return 0;
+done

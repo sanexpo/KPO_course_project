@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LocalDebuggerCommandArguments>-in:"$(ProjectDir)in.txt" -out:out.txt -log:log.txt</LocalDebuggerCommandArguments>
+    <LocalDebuggerWorkingDirectory>$(TargetDir)</LocalDebuggerWorkingDirectory>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+    <LocalDebuggerCommandArgumentsHistory>-in:"E:\пи\2 курс\курсовая кпо\PAS-2026\PAS-2026\in.txt" -out:out.txt -log:log.txt|</LocalDebuggerCommandArgumentsHistory>
+  </PropertyGroup>
+</Project>

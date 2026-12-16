@@ -1,0 +1,11 @@
+func int16 main() do
+    dec int16 z = 2;
+    dec bool x;
+    read[x];
+    is (x) do
+        z = 0;
+    done otherwise do
+        z = 0;
+    done
+    return 10 / z;
+done

@@ -1,0 +1,71 @@
+.586
+.model flat, stdcall
+ExitProcess         PROTO :DWORD
+pas_init            PROTO
+pas_print           PROTO :DWORD, :DWORD
+pas_read            PROTO :DWORD, :DWORD
+pas_copy            PROTO :DWORD, :DWORD
+pas_concat          PROTO :DWORD, :DWORD, :DWORD
+pas_str_compare     PROTO :DWORD, :DWORD
+pas_fail            PROTO :DWORD
+
+.const
+pas_literal_2       SDWORD 0
+pas_literal_3       SDWORD 2
+pas_literal_4       SDWORD 10
+
+.code
+pas_function_0:
+          push ebp
+          mov ebp, esp
+          mov ecx, 1
+pas_init_locals_0:
+          push 0
+          loop pas_init_locals_0
+          push DWORD PTR pas_literal_2
+          pop eax
+          mov WORD PTR [ebp-4], ax
+          push DWORD PTR pas_literal_3
+          pop eax
+          mov WORD PTR [ebp-4], ax
+          push DWORD PTR pas_literal_4
+          movsx eax, WORD PTR [ebp-4]
+          push eax
+          pop ecx
+          pop eax
+          test ecx, ecx
+          jz pas_div_zero
+          cmp eax, 80000000h
+          jne pas_divide_1
+          cmp ecx, -1
+          je pas_overflow
+pas_divide_1:
+          cdq
+          idiv ecx
+          cmp eax, -32768
+          jl pas_overflow
+          cmp eax, 32767
+          jg pas_overflow
+          push eax
+          pop eax
+          jmp pas_return_0
+pas_return_0:
+          mov esp, ebp
+          pop ebp
+          ret 0
+
+pas_div_zero:
+          push 1
+          call pas_fail
+pas_overflow:
+          push 2
+          call pas_fail
+pas_bad_shift:
+          push 3
+          call pas_fail
+pas_start:
+          call pas_init
+          call pas_function_0
+          push eax
+          call ExitProcess
+END pas_start

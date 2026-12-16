@@ -1,0 +1,4 @@
+func int16 main() do
+    return 0;
+done
+// Последняя строка без переноса

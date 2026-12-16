@@ -1,0 +1,1 @@
+func int16 demo(dec int16 x) do|return x;|done|func int16 main() do|dec int16 x = 0;|return x;|done|

@@ -1,0 +1,1 @@
+func int16 main() do|dec int16 x = 0;|return 10 / x;|done|

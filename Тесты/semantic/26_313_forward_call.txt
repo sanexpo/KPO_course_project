@@ -1,0 +1,7 @@
+func int16 main() do
+    return after();
+done
+
+func int16 after() do
+    return 0;
+done

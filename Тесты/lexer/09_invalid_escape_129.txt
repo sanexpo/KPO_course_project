@@ -1,0 +1,4 @@
+func int16 main() do
+    print["bad\q"];
+    return 0;
+done

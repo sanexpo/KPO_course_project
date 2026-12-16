@@ -1,0 +1,33 @@
+Шаг : Правило             Входная лента                 Стек               
+0   : S->ftHS             ftm()$                        S$                  
+0   : SAVESTATE:          1
+0   :                     ftm()$                        ftHS$               
+1   :                     tm()$                         tHS$                
+2   :                     m()$                          HS$                 
+3   : TNS_NORULECHAIN/NS_NORULE
+3   : RESSTATE            
+3   :                     ftm()$                        S$                  
+4   : S->ftm(){NP         ftm()$                        S$                  
+4   : SAVESTATE:          1
+4   :                     ftm()$                        ftm(){NP$           
+5   :                     tm()$                         tm(){NP$            
+6   :                     m()$                          m(){NP$             
+7   :                     ()$                           (){NP$              
+8   :                     )$                            ){NP$               
+9   :                     $                             {NP$                
+10  : TS_NOK/NS_NORULECHAIN
+10  : RESSTATE            
+10  :                     ftm()$                        S$                  
+11  : S->ftm(){N          ftm()$                        S$                  
+11  : SAVESTATE:          1
+11  :                     ftm()$                        ftm(){N$            
+12  :                     tm()$                         tm(){N$             
+13  :                     m()$                          m(){N$              
+14  :                     ()$                           (){N$               
+15  :                     )$                            ){N$                
+16  :                     $                             {N$                 
+17  : TS_NOK/NS_NORULECHAIN
+17  : RESSTATE            
+17  :                     ftm()$                        S$                  
+18  : TNS_NORULECHAIN/NS_NORULE
+19  : ------>NS_NORULE    

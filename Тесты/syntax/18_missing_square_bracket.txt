@@ -1,0 +1,4 @@
+func int16 main() do
+    print["text";
+    return 0;
+done

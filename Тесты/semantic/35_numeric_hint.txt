@@ -1,0 +1,5 @@
+func int16 main() do
+    dec int8 x = 1;
+    dec int8 y = 1 + x * 2;
+    return 0;
+done

@@ -1,0 +1,1 @@
+func int16 main() do|is (t) do|dec int16 x;|done otherwise do|dec int16 x;|done|return 0;|done|

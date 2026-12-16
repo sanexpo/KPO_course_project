@@ -1,0 +1,10 @@
+func int16 main() do
+    dec int8 small = -128;
+    dec int16 medium = -32768;
+    dec int32 large = 2147483647;
+    dec char symbol = '\n';
+    dec bool ready = t;
+    dec string message = "Готово: \"да\" \\";
+    print[small, medium, large, symbol, ready, message, f];
+    return 0;
+done

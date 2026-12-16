@@ -1,0 +1,1 @@
+func int16 main() do|return 1 / ((8 shr 1) - 4);|done|

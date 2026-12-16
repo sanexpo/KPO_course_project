@@ -1,0 +1,24 @@
+Шаг : Правило             Входная лента                 Стек               
+0   : S->ftHS             fm(){rl;}$                    S$                  
+0   : SAVESTATE:          1
+0   :                     fm(){rl;}$                    ftHS$               
+1   :                     m(){rl;}$                     tHS$                
+2   : TS_NOK/NS_NORULECHAIN
+2   : RESSTATE            
+2   :                     fm(){rl;}$                    S$                  
+3   : S->ftm(){NP         fm(){rl;}$                    S$                  
+3   : SAVESTATE:          1
+3   :                     fm(){rl;}$                    ftm(){NP$           
+4   :                     m(){rl;}$                     tm(){NP$            
+5   : TS_NOK/NS_NORULECHAIN
+5   : RESSTATE            
+5   :                     fm(){rl;}$                    S$                  
+6   : S->ftm(){N          fm(){rl;}$                    S$                  
+6   : SAVESTATE:          1
+6   :                     fm(){rl;}$                    ftm(){N$            
+7   :                     m(){rl;}$                     tm(){N$             
+8   : TS_NOK/NS_NORULECHAIN
+8   : RESSTATE            
+8   :                     fm(){rl;}$                    S$                  
+9   : TNS_NORULECHAIN/NS_NORULE
+10  : ------>NS_NORULE    

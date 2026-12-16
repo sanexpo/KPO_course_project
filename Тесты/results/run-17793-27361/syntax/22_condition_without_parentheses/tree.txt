@@ -1,0 +1,49 @@
+Шаг : Правило             Входная лента                 Стек               
+0   : S->ftHS             ftm(){ql{}w{}rl;}$            S$                  
+0   : SAVESTATE:          1
+0   :                     ftm(){ql{}w{}rl;}$            ftHS$               
+1   :                     tm(){ql{}w{}rl;}$             tHS$                
+2   :                     m(){ql{}w{}rl;}$              HS$                 
+3   : TNS_NORULECHAIN/NS_NORULE
+3   : RESSTATE            
+3   :                     ftm(){ql{}w{}rl;}$            S$                  
+4   : S->ftm(){NP         ftm(){ql{}w{}rl;}$            S$                  
+4   : SAVESTATE:          1
+4   :                     ftm(){ql{}w{}rl;}$            ftm(){NP$           
+5   :                     tm(){ql{}w{}rl;}$             tm(){NP$            
+6   :                     m(){ql{}w{}rl;}$              m(){NP$             
+7   :                     (){ql{}w{}rl;}$               (){NP$              
+8   :                     ){ql{}w{}rl;}$                ){NP$               
+9   :                     {ql{}w{}rl;}$                 {NP$                
+10  :                     ql{}w{}rl;}$                  NP$                 
+11  : N->q(E){BJ          ql{}w{}rl;}$                  NP$                 
+11  : SAVESTATE:          2
+11  :                     ql{}w{}rl;}$                  q(E){BJP$           
+12  :                     l{}w{}rl;}$                   (E){BJP$            
+13  : TS_NOK/NS_NORULECHAIN
+13  : RESSTATE            
+13  :                     ql{}w{}rl;}$                  NP$                 
+14  : TNS_NORULECHAIN/NS_NORULE
+14  : RESSTATE            
+14  :                     ftm(){ql{}w{}rl;}$            S$                  
+15  : S->ftm(){N          ftm(){ql{}w{}rl;}$            S$                  
+15  : SAVESTATE:          1
+15  :                     ftm(){ql{}w{}rl;}$            ftm(){N$            
+16  :                     tm(){ql{}w{}rl;}$             tm(){N$             
+17  :                     m(){ql{}w{}rl;}$              m(){N$              
+18  :                     (){ql{}w{}rl;}$               (){N$               
+19  :                     ){ql{}w{}rl;}$                ){N$                
+20  :                     {ql{}w{}rl;}$                 {N$                 
+21  :                     ql{}w{}rl;}$                  N$                  
+22  : N->q(E){BJ          ql{}w{}rl;}$                  N$                  
+22  : SAVESTATE:          2
+22  :                     ql{}w{}rl;}$                  q(E){BJ$            
+23  :                     l{}w{}rl;}$                   (E){BJ$             
+24  : TS_NOK/NS_NORULECHAIN
+24  : RESSTATE            
+24  :                     ql{}w{}rl;}$                  N$                  
+25  : TNS_NORULECHAIN/NS_NORULE
+25  : RESSTATE            
+25  :                     ftm(){ql{}w{}rl;}$            S$                  
+26  : TNS_NORULECHAIN/NS_NORULE
+27  : ------>NS_NORULE    

@@ -1,0 +1,7 @@
+func int16 main() do
+    return 0;
+done
+
+func int16 later(dec int16 x) do
+    return x;
+done

@@ -1,0 +1,6 @@
+func int16 take(dec int16 value) do
+    return value;
+done
+func int16 main() do
+    return take(t);
+done

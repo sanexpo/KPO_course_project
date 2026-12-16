@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Debug\\PolishNotation.cpp.obj.dt.obj",
+            "outputs": [
+                "Debug\\PolishNotation.cpp.obj.dt.module.json",
+                "Debug\\PolishNotation.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

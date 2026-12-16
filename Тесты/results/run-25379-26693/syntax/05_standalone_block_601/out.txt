@@ -1,0 +1,1 @@
+func int16 main() do|do|print[1];|done|return 0;|done|

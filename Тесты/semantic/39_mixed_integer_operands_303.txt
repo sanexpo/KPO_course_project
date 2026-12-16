@@ -1,0 +1,5 @@
+func int16 main() do
+    dec int8 small = 1;
+    dec int16 normal = 2;
+    return small + normal;
+done

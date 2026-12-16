@@ -1,0 +1,35 @@
+Шаг : Правило             Входная лента                 Стек               
+0   : S->ftHS             ftm(){w{}rl;}$                S$                  
+0   : SAVESTATE:          1
+0   :                     ftm(){w{}rl;}$                ftHS$               
+1   :                     tm(){w{}rl;}$                 tHS$                
+2   :                     m(){w{}rl;}$                  HS$                 
+3   : TNS_NORULECHAIN/NS_NORULE
+3   : RESSTATE            
+3   :                     ftm(){w{}rl;}$                S$                  
+4   : S->ftm(){NP         ftm(){w{}rl;}$                S$                  
+4   : SAVESTATE:          1
+4   :                     ftm(){w{}rl;}$                ftm(){NP$           
+5   :                     tm(){w{}rl;}$                 tm(){NP$            
+6   :                     m(){w{}rl;}$                  m(){NP$             
+7   :                     (){w{}rl;}$                   (){NP$              
+8   :                     ){w{}rl;}$                    ){NP$               
+9   :                     {w{}rl;}$                     {NP$                
+10  :                     w{}rl;}$                      NP$                 
+11  : TNS_NORULECHAIN/NS_NORULE
+11  : RESSTATE            
+11  :                     ftm(){w{}rl;}$                S$                  
+12  : S->ftm(){N          ftm(){w{}rl;}$                S$                  
+12  : SAVESTATE:          1
+12  :                     ftm(){w{}rl;}$                ftm(){N$            
+13  :                     tm(){w{}rl;}$                 tm(){N$             
+14  :                     m(){w{}rl;}$                  m(){N$              
+15  :                     (){w{}rl;}$                   (){N$               
+16  :                     ){w{}rl;}$                    ){N$                
+17  :                     {w{}rl;}$                     {N$                 
+18  :                     w{}rl;}$                      N$                  
+19  : TNS_NORULECHAIN/NS_NORULE
+19  : RESSTATE            
+19  :                     ftm(){w{}rl;}$                S$                  
+20  : TNS_NORULECHAIN/NS_NORULE
+21  : ------>NS_NORULE    

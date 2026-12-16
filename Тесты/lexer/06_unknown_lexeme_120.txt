@@ -1,0 +1,4 @@
+func int16 main() do
+    dec int16 2value = 1;
+    return 0;
+done

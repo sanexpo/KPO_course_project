@@ -1,0 +1,15 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PAS-2026/PAS-2026.vcxproj" Id="35732b6f-53f1-408d-ae07-960d7149337c" />
+  <Project Path="Library/Library.vcxproj" Id="19d27c45-d8d9-4801-929a-617c78cf2f9a">
+    <Platform Solution="*|x64" Project="Win32" />
+    <Build Solution="*|x64" Project="false" />
+  </Project>
+  <Project Path="Assembler/Assembler.vcxproj" Id="cc371fac-e476-4851-af61-a0725d447461">
+    <Platform Solution="*|x64" Project="Win32" />
+    <Build Solution="*|x64" Project="false" />
+  </Project>
+</Solution>

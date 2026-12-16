@@ -1,0 +1,284 @@
+﻿  Assembling out.asm...
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ __purecall.
+libcpmt.lib(locale.obj) : error LNK2001: неразрешенный внешний символ __purecall.
+libcpmt.lib(wlocale.obj) : error LNK2001: неразрешенный внешний символ __purecall.
+libcpmt.lib(xlocale.obj) : error LNK2001: неразрешенный внешний символ __purecall.
+Library.lib(Library.obj) : error LNK2001: неразрешенный внешний символ __purecall.
+libcpmt.lib(locale0.obj) : error LNK2001: неразрешенный внешний символ __purecall.
+libcpmt.lib(cin.obj) : error LNK2001: неразрешенный внешний символ __purecall.
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ __purecall.
+libcpmt.lib(xlocale.obj) : error LNK2001: неразрешенный внешний символ ___std_terminate.
+libcpmt.lib(locale.obj) : error LNK2001: неразрешенный внешний символ ___std_terminate.
+libcpmt.lib(iosptrs.obj) : error LNK2001: неразрешенный внешний символ ___std_terminate.
+libcpmt.lib(ios.obj) : error LNK2001: неразрешенный внешний символ ___std_terminate.
+libcpmt.lib(wlocale.obj) : error LNK2001: неразрешенный внешний символ ___std_terminate.
+Library.lib(Library.obj) : error LNK2001: неразрешенный внешний символ ___std_terminate.
+libcpmt.lib(cin.obj) : error LNK2001: неразрешенный внешний символ ___std_terminate.
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ ___std_terminate.
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ ___std_terminate.
+libcpmt.lib(xstoull.obj) : error LNK2001: неразрешенный внешний символ _isspace.
+Library.lib(Library.obj) : error LNK2001: неразрешенный внешний символ _isspace.
+libcpmt.lib(xstol.obj) : error LNK2001: неразрешенный внешний символ _isspace.
+libcpmt.lib(xstoul.obj) : error LNK2001: неразрешенный внешний символ _isspace.
+libcpmt.lib(xstoll.obj) : error LNK2001: неразрешенный внешний символ _isspace.
+Library.lib(Library.obj) : error LNK2019: ссылка на неразрешенный внешний символ _strcspn в функции "private: class std::ostreambuf_iterator<char,struct std::char_traits<char> > __thiscall std::num_put<char,class std::ostreambuf_iterator<char,struct std::char_traits<char> > >::_Fput_v3<0>(class std::ostreambuf_iterator<char,struct std::char_traits<char> >,class std::ios_base &,char,char const *,unsigned int,bool)const " (??$_Fput_v3@$0A@@?$num_put@DV?$ostreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@ABE?AV?$ostreambuf_iterator@DU?$char_traits@D@std@@@1@V21@AAVios_base@1@DPBDI_N@Z).
+libcpmt.lib(locale.obj) : error LNK2001: неразрешенный внешний символ _strcspn.
+libcpmt.lib(wlocale.obj) : error LNK2001: неразрешенный внешний символ _strcspn.
+libcpmt.lib(xlocale.obj) : error LNK2001: неразрешенный внешний символ _calloc.
+Library.lib(Library.obj) : error LNK2001: неразрешенный внешний символ _calloc.
+libcpmt.lib(_tolower.obj) : error LNK2001: неразрешенный внешний символ _calloc.
+libcpmt.lib(locale.obj) : error LNK2001: неразрешенный внешний символ _calloc.
+libcpmt.lib(wlocale.obj) : error LNK2001: неразрешенный внешний символ _calloc.
+libcpmt.lib(xlocale.obj) : error LNK2001: неразрешенный внешний символ _free.
+libcpmt.lib(xwcsxfrm.obj) : error LNK2001: неразрешенный внешний символ _free.
+libcpmt.lib(StlCompareStringA.obj) : error LNK2001: неразрешенный внешний символ _free.
+LIBCMT.lib(delete_scalar.obj) : error LNK2001: неразрешенный внешний символ _free.
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ _free.
+libcpmt.lib(locale.obj) : error LNK2001: неразрешенный внешний символ _free.
+libcpmt.lib(StlLCMapStringA.obj) : error LNK2001: неразрешенный внешний символ _free.
+libcpmt.lib(wlocale.obj) : error LNK2001: неразрешенный внешний символ _free.
+Library.lib(Library.obj) : error LNK2001: неразрешенный внешний символ _free.
+libcpmt.lib(locale0.obj) : error LNK2001: неразрешенный внешний символ _free.
+libcpmt.lib(cin.obj) : error LNK2001: неразрешенный внешний символ _free.
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ _free.
+Library.lib(Library.obj) : error LNK2019: ссылка на неразрешенный внешний символ _exit в функции _pas_fail@4.
+Library.lib(Library.obj) : error LNK2019: ссылка на неразрешенный внешний символ _strtoll в функции _pas_read@8.
+Library.lib(Library.obj) : error LNK2019: ссылка на неразрешенный внешний символ _frexp в функции "protected: virtual class std::ostreambuf_iterator<char,struct std::char_traits<char> > __thiscall std::num_put<char,class std::ostreambuf_iterator<char,struct std::char_traits<char> > >::do_put(class std::ostreambuf_iterator<char,struct std::char_traits<char> >,class std::ios_base &,char,double)const " (?do_put@?$num_put@DV?$ostreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@MBE?AV?$ostreambuf_iterator@DU?$char_traits@D@std@@@2@V32@AAVios_base@2@DN@Z).
+libcpmt.lib(locale.obj) : error LNK2001: неразрешенный внешний символ _frexp.
+libcpmt.lib(wlocale.obj) : error LNK2001: неразрешенный внешний символ _frexp.
+Library.lib(Library.obj) : error LNK2019: ссылка на неразрешенный внешний символ ___stdio_common_vsprintf_s в функции _sprintf_s.
+libcpmt.lib(locale.obj) : error LNK2001: неразрешенный внешний символ ___stdio_common_vsprintf_s.
+libcpmt.lib(wlocale.obj) : error LNK2001: неразрешенный внешний символ ___stdio_common_vsprintf_s.
+libcpmt.lib(xlocale.obj) : error LNK2001: неразрешенный внешний символ ___stdio_common_vsprintf_s.
+LIBCMT.lib(throw_bad_alloc.obj) : error LNK2001: неразрешенный внешний символ ___std_exception_copy.
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ ___std_exception_copy.
+libcpmt.lib(locale.obj) : error LNK2001: неразрешенный внешний символ ___std_exception_copy.
+libcpmt.lib(wlocale.obj) : error LNK2001: неразрешенный внешний символ ___std_exception_copy.
+libcpmt.lib(xlocale.obj) : error LNK2001: неразрешенный внешний символ ___std_exception_copy.
+Library.lib(Library.obj) : error LNK2001: неразрешенный внешний символ ___std_exception_copy.
+libcpmt.lib(xthrow.obj) : error LNK2001: неразрешенный внешний символ ___std_exception_copy.
+libcpmt.lib(cin.obj) : error LNK2001: неразрешенный внешний символ ___std_exception_copy.
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ ___std_exception_copy.
+LIBCMT.lib(throw_bad_alloc.obj) : error LNK2001: неразрешенный внешний символ ___std_exception_destroy.
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ ___std_exception_destroy.
+libcpmt.lib(locale.obj) : error LNK2001: неразрешенный внешний символ ___std_exception_destroy.
+libcpmt.lib(wlocale.obj) : error LNK2001: неразрешенный внешний символ ___std_exception_destroy.
+libcpmt.lib(xlocale.obj) : error LNK2001: неразрешенный внешний символ ___std_exception_destroy.
+Library.lib(Library.obj) : error LNK2001: неразрешенный внешний символ ___std_exception_destroy.
+libcpmt.lib(xthrow.obj) : error LNK2001: неразрешенный внешний символ ___std_exception_destroy.
+libcpmt.lib(cin.obj) : error LNK2001: неразрешенный внешний символ ___std_exception_destroy.
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ ___std_exception_destroy.
+Library.lib(Library.obj) : error LNK2019: ссылка на неразрешенный внешний символ _localeconv в функции "private: class std::ostreambuf_iterator<char,struct std::char_traits<char> > __thiscall std::num_put<char,class std::ostreambuf_iterator<char,struct std::char_traits<char> > >::_Fput_v3<0>(class std::ostreambuf_iterator<char,struct std::char_traits<char> >,class std::ios_base &,char,char const *,unsigned int,bool)const " (??$_Fput_v3@$0A@@?$num_put@DV?$ostreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@ABE?AV?$ostreambuf_iterator@DU?$char_traits@D@std@@@1@V21@AAVios_base@1@DPBDI_N@Z).
+libcpmt.lib(locale.obj) : error LNK2001: неразрешенный внешний символ _localeconv.
+libcpmt.lib(wlocale.obj) : error LNK2001: неразрешенный внешний символ _localeconv.
+libcpmt.lib(xlocale.obj) : error LNK2001: неразрешенный внешний символ _localeconv.
+LIBCMT.lib(throw_bad_alloc.obj) : error LNK2001: неразрешенный внешний символ __CxxThrowException@8.
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ __CxxThrowException@8.
+libcpmt.lib(locale.obj) : error LNK2001: неразрешенный внешний символ __CxxThrowException@8.
+libcpmt.lib(wlocale.obj) : error LNK2001: неразрешенный внешний символ __CxxThrowException@8.
+libcpmt.lib(xlocale.obj) : error LNK2001: неразрешенный внешний символ __CxxThrowException@8.
+Library.lib(Library.obj) : error LNK2001: неразрешенный внешний символ __CxxThrowException@8.
+libcpmt.lib(xthrow.obj) : error LNK2001: неразрешенный внешний символ __CxxThrowException@8.
+libcpmt.lib(cin.obj) : error LNK2001: неразрешенный внешний символ __CxxThrowException@8.
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ __CxxThrowException@8.
+libcpmt.lib(wlocale.obj) : error LNK2001: неразрешенный внешний символ ___CxxFrameHandler3.
+libcpmt.lib(xlocale.obj) : error LNK2001: неразрешенный внешний символ ___CxxFrameHandler3.
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ ___CxxFrameHandler3.
+libcpmt.lib(locale.obj) : error LNK2001: неразрешенный внешний символ ___CxxFrameHandler3.
+libcpmt.lib(iosptrs.obj) : error LNK2001: неразрешенный внешний символ ___CxxFrameHandler3.
+libcpmt.lib(ios.obj) : error LNK2001: неразрешенный внешний символ ___CxxFrameHandler3.
+Library.lib(Library.obj) : error LNK2001: неразрешенный внешний символ ___CxxFrameHandler3.
+libcpmt.lib(locale0.obj) : error LNK2001: неразрешенный внешний символ ___CxxFrameHandler3.
+libcpmt.lib(cin.obj) : error LNK2001: неразрешенный внешний символ ___CxxFrameHandler3.
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ ___CxxFrameHandler3.
+Library.lib(Library.obj) : error LNK2019: ссылка на неразрешенный внешний символ __dclass в функции "protected: virtual class std::ostreambuf_iterator<char,struct std::char_traits<char> > __thiscall std::num_put<char,class std::ostreambuf_iterator<char,struct std::char_traits<char> > >::do_put(class std::ostreambuf_iterator<char,struct std::char_traits<char> >,class std::ios_base &,char,double)const " (?do_put@?$num_put@DV?$ostreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@MBE?AV?$ostreambuf_iterator@DU?$char_traits@D@std@@@2@V32@AAVios_base@2@DN@Z).
+libcpmt.lib(locale.obj) : error LNK2001: неразрешенный внешний символ __dclass.
+libcpmt.lib(wlocale.obj) : error LNK2001: неразрешенный внешний символ __dclass.
+Library.lib(Library.obj) : error LNK2019: ссылка на неразрешенный внешний символ __ldclass в функции "protected: virtual class std::ostreambuf_iterator<char,struct std::char_traits<char> > __thiscall std::num_put<char,class std::ostreambuf_iterator<char,struct std::char_traits<char> > >::do_put(class std::ostreambuf_iterator<char,struct std::char_traits<char> >,class std::ios_base &,char,long double)const " (?do_put@?$num_put@DV?$ostreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@MBE?AV?$ostreambuf_iterator@DU?$char_traits@D@std@@@2@V32@AAVios_base@2@DO@Z).
+libcpmt.lib(locale.obj) : error LNK2001: неразрешенный внешний символ __ldclass.
+libcpmt.lib(wlocale.obj) : error LNK2001: неразрешенный внешний символ __ldclass.
+libcpmt.lib(xlocale.obj) : error LNK2001: неразрешенный внешний символ _memcpy.
+libcpmt.lib(xwcsxfrm.obj) : error LNK2001: неразрешенный внешний символ _memcpy.
+libcpmt.lib(xstrxfrm.obj) : error LNK2001: неразрешенный внешний символ _memcpy.
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ _memcpy.
+libcpmt.lib(locale.obj) : error LNK2001: неразрешенный внешний символ _memcpy.
+libcpmt.lib(vector_algorithms.obj) : error LNK2001: неразрешенный внешний символ _memcpy.
+libcpmt.lib(wlocale.obj) : error LNK2001: неразрешенный внешний символ _memcpy.
+Library.lib(Library.obj) : error LNK2001: неразрешенный внешний символ _memcpy.
+libcpmt.lib(locale0.obj) : error LNK2001: неразрешенный внешний символ _memcpy.
+libcpmt.lib(cin.obj) : error LNK2001: неразрешенный внешний символ _memcpy.
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ _memcpy.
+libcpmt.lib(locale.obj) : error LNK2001: неразрешенный внешний символ _memmove.
+libcpmt.lib(vector_algorithms.obj) : error LNK2001: неразрешенный внешний символ _memmove.
+libcpmt.lib(wlocale.obj) : error LNK2001: неразрешенный внешний символ _memmove.
+libcpmt.lib(xlocale.obj) : error LNK2001: неразрешенный внешний символ _memmove.
+Library.lib(Library.obj) : error LNK2001: неразрешенный внешний символ _memmove.
+libcpmt.lib(cin.obj) : error LNK2001: неразрешенный внешний символ _memmove.
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ _memmove.
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ _memmove.
+libcpmt.lib(xlocale.obj) : error LNK2001: неразрешенный внешний символ _memset.
+LIBCMT.lib(utility_desktop.obj) : error LNK2001: неразрешенный внешний символ _memset.
+Library.lib(Library.obj) : error LNK2001: неразрешенный внешний символ _memset.
+libcpmt.lib(locale.obj) : error LNK2001: неразрешенный внешний символ _memset.
+libcpmt.lib(vector_algorithms.obj) : error LNK2001: неразрешенный внешний символ _memset.
+libcpmt.lib(wlocale.obj) : error LNK2001: неразрешенный внешний символ _memset.
+libcpmt.lib(xlock.obj) : error LNK2019: ссылка на неразрешенный внешний символ __lock_locales в функции "public: __thiscall std::_Lockit::_Lockit(int)" (??0_Lockit@std@@QAE@H@Z).
+libcpmt.lib(xlock.obj) : error LNK2019: ссылка на неразрешенный внешний символ __unlock_locales в функции "public: __thiscall std::_Lockit::~_Lockit(void)" (??1_Lockit@std@@QAE@XZ).
+libcpmt.lib(uncaught_exception.obj) : error LNK2019: ссылка на неразрешенный внешний символ ___uncaught_exception в функции "bool __cdecl std::uncaught_exception(void)" (?uncaught_exception@std@@YA_NXZ).
+libcpmt.lib(xlocale.obj) : error LNK2001: неразрешенный внешний символ _malloc.
+libcpmt.lib(xwcsxfrm.obj) : error LNK2001: неразрешенный внешний символ _malloc.
+libcpmt.lib(StlCompareStringA.obj) : error LNK2001: неразрешенный внешний символ _malloc.
+LIBCMT.lib(new_scalar.obj) : error LNK2001: неразрешенный внешний символ _malloc.
+libcpmt.lib(locale0.obj) : error LNK2001: неразрешенный внешний символ _malloc.
+libcpmt.lib(locale.obj) : error LNK2001: неразрешенный внешний символ _malloc.
+libcpmt.lib(StlLCMapStringA.obj) : error LNK2001: неразрешенный внешний символ _malloc.
+libcpmt.lib(wlocale.obj) : error LNK2001: неразрешенный внешний символ _malloc.
+libcpmt.lib(locale0.obj) : error LNK2019: ссылка на неразрешенный внешний символ __wsetlocale в функции "public: static void __cdecl std::_Locinfo::_Locinfo_ctor(class std::_Locinfo *,char const *)" (?_Locinfo_ctor@_Locinfo@std@@SAXPAV12@PBD@Z).
+libcpmt.lib(locale.obj) : error LNK2001: неразрешенный внешний символ __wsetlocale.
+libcpmt.lib(locale0.obj) : error LNK2019: ссылка на неразрешенный внешний символ _setlocale в функции "public: static void __cdecl std::_Locinfo::_Locinfo_ctor(class std::_Locinfo *,char const *)" (?_Locinfo_ctor@_Locinfo@std@@SAXPAV12@PBD@Z).
+libcpmt.lib(locale.obj) : error LNK2001: неразрешенный внешний символ _setlocale.
+libcpmt.lib(_tolower.obj) : error LNK2019: ссылка на неразрешенный внешний символ ___pctype_func в функции __Getctype.
+libcpmt.lib(xwctomb.obj) : error LNK2001: неразрешенный внешний символ ___pctype_func.
+libcpmt.lib(_toupper.obj) : error LNK2001: неразрешенный внешний символ ___pctype_func.
+libcpmt.lib(_tolower.obj) : error LNK2019: ссылка на неразрешенный внешний символ _isupper в функции __Tolower.
+libcpmt.lib(xdateord.obj) : error LNK2001: неразрешенный внешний символ ____lc_locale_name_func.
+libcpmt.lib(xwcscoll.obj) : error LNK2001: неразрешенный внешний символ ____lc_locale_name_func.
+libcpmt.lib(xwcsxfrm.obj) : error LNK2001: неразрешенный внешний символ ____lc_locale_name_func.
+libcpmt.lib(xstrxfrm.obj) : error LNK2001: неразрешенный внешний символ ____lc_locale_name_func.
+libcpmt.lib(_tolower.obj) : error LNK2001: неразрешенный внешний символ ____lc_locale_name_func.
+libcpmt.lib(xwctomb.obj) : error LNK2001: неразрешенный внешний символ ____lc_locale_name_func.
+libcpmt.lib(_toupper.obj) : error LNK2001: неразрешенный внешний символ ____lc_locale_name_func.
+libcpmt.lib(xstrcoll.obj) : error LNK2001: неразрешенный внешний символ ____lc_locale_name_func.
+libcpmt.lib(_tolower.obj) : error LNK2019: ссылка на неразрешенный внешний символ ____lc_codepage_func в функции __Getctype.
+libcpmt.lib(xwctomb.obj) : error LNK2001: неразрешенный внешний символ ____lc_codepage_func.
+libcpmt.lib(_toupper.obj) : error LNK2001: неразрешенный внешний символ ____lc_codepage_func.
+libcpmt.lib(_tolower.obj) : error LNK2019: ссылка на неразрешенный внешний символ __wcsdup в функции __Getctype.
+libcpmt.lib(xstrcoll.obj) : error LNK2001: неразрешенный внешний символ __wcsdup.
+libcpmt.lib(xstrcoll.obj) : error LNK2019: ссылка на неразрешенный внешний символ __errno в функции __Strcoll.
+libcpmt.lib(xmbtowc.obj) : error LNK2001: неразрешенный внешний символ __errno.
+libcpmt.lib(xwcscoll.obj) : error LNK2001: неразрешенный внешний символ __errno.
+libcpmt.lib(xstol.obj) : error LNK2001: неразрешенный внешний символ __errno.
+libcpmt.lib(xstoul.obj) : error LNK2001: неразрешенный внешний символ __errno.
+libcpmt.lib(xstoll.obj) : error LNK2001: неразрешенный внешний символ __errno.
+libcpmt.lib(xstoull.obj) : error LNK2001: неразрешенный внешний символ __errno.
+libcpmt.lib(xwctomb.obj) : error LNK2001: неразрешенный внешний символ __errno.
+libcpmt.lib(locale.obj) : error LNK2001: неразрешенный внешний символ __errno.
+libcpmt.lib(wlocale.obj) : error LNK2001: неразрешенный внешний символ __errno.
+libcpmt.lib(xlocale.obj) : error LNK2001: неразрешенный внешний символ __errno.
+libcpmt.lib(xwctomb.obj) : error LNK2019: ссылка на неразрешенный внешний символ ____mb_cur_max_func в функции __Getcvt.
+libcpmt.lib(_toupper.obj) : error LNK2019: ссылка на неразрешенный внешний символ _islower в функции __Toupper.
+libcpmt.lib(cin.obj) : error LNK2019: ссылка на неразрешенный внешний символ ___acrt_iob_func в функции "void __cdecl std::`dynamic initializer for 'fin''(void)" (??__Efin@std@@YAXXZ).
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ ___acrt_iob_func.
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ ___acrt_iob_func.
+libcpmt.lib(cin.obj) : error LNK2019: ссылка на неразрешенный внешний символ __get_stream_buffer_pointers в функции "protected: void __thiscall std::basic_filebuf<char,struct std::char_traits<char> >::_Init(struct _iobuf *,enum std::basic_filebuf<char,struct std::char_traits<char> >::_Initfl)" (?_Init@?$basic_filebuf@DU?$char_traits@D@std@@@std@@IAEXPAU_iobuf@@W4_Initfl@12@@Z).
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ __get_stream_buffer_pointers.
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ __get_stream_buffer_pointers.
+libcpmt.lib(cin.obj) : error LNK2019: ссылка на неразрешенный внешний символ _fclose в функции "public: virtual __thiscall std::basic_filebuf<char,struct std::char_traits<char> >::~basic_filebuf<char,struct std::char_traits<char> >(void)" (??1?$basic_filebuf@DU?$char_traits@D@std@@@std@@UAE@XZ).
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ _fclose.
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ _fclose.
+libcpmt.lib(cin.obj) : error LNK2019: ссылка на неразрешенный внешний символ _fflush в функции "protected: virtual int __thiscall std::basic_filebuf<char,struct std::char_traits<char> >::sync(void)" (?sync@?$basic_filebuf@DU?$char_traits@D@std@@@std@@MAEHXZ).
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ _fflush.
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ _fflush.
+libcpmt.lib(cin.obj) : error LNK2019: ссылка на неразрешенный внешний символ _fgetc в функции "bool __cdecl std::_Fgetc<char>(char &,struct _iobuf *)" (??$_Fgetc@D@std@@YA_NAADPAU_iobuf@@@Z).
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ _fgetc.
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ _fgetc.
+libcpmt.lib(cin.obj) : error LNK2019: ссылка на неразрешенный внешний символ _fgetpos в функции "protected: virtual class std::fpos<struct _Mbstatet> __thiscall std::basic_filebuf<char,struct std::char_traits<char> >::seekoff(__int64,int,int)" (?seekoff@?$basic_filebuf@DU?$char_traits@D@std@@@std@@MAE?AV?$fpos@U_Mbstatet@@@2@_JHH@Z).
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ _fgetpos.
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ _fgetpos.
+libcpmt.lib(cin.obj) : error LNK2019: ссылка на неразрешенный внешний символ _fputc в функции "bool __cdecl std::_Fputc<char>(char,struct _iobuf *)" (??$_Fputc@D@std@@YA_NDPAU_iobuf@@@Z).
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ _fputc.
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ _fputc.
+libcpmt.lib(cin.obj) : error LNK2019: ссылка на неразрешенный внешний символ _fread в функции "protected: virtual __int64 __thiscall std::basic_filebuf<char,struct std::char_traits<char> >::xsgetn(char *,__int64)" (?xsgetn@?$basic_filebuf@DU?$char_traits@D@std@@@std@@MAE_JPAD_J@Z).
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ _fread.
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ _fread.
+libcpmt.lib(cin.obj) : error LNK2019: ссылка на неразрешенный внешний символ _fsetpos в функции "protected: virtual class std::fpos<struct _Mbstatet> __thiscall std::basic_filebuf<char,struct std::char_traits<char> >::seekpos(class std::fpos<struct _Mbstatet>,int)" (?seekpos@?$basic_filebuf@DU?$char_traits@D@std@@@std@@MAE?AV?$fpos@U_Mbstatet@@@2@V32@H@Z).
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ _fsetpos.
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ _fsetpos.
+libcpmt.lib(cin.obj) : error LNK2019: ссылка на неразрешенный внешний символ __fseeki64 в функции "protected: virtual class std::fpos<struct _Mbstatet> __thiscall std::basic_filebuf<char,struct std::char_traits<char> >::seekoff(__int64,int,int)" (?seekoff@?$basic_filebuf@DU?$char_traits@D@std@@@std@@MAE?AV?$fpos@U_Mbstatet@@@2@_JHH@Z).
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ __fseeki64.
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ __fseeki64.
+libcpmt.lib(cin.obj) : error LNK2019: ссылка на неразрешенный внешний символ _fwrite в функции "protected: bool __thiscall std::basic_filebuf<char,struct std::char_traits<char> >::_Endwrite(void)" (?_Endwrite@?$basic_filebuf@DU?$char_traits@D@std@@@std@@IAE_NXZ).
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ _fwrite.
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ _fwrite.
+libcpmt.lib(cin.obj) : error LNK2019: ссылка на неразрешенный внешний символ _setvbuf в функции "protected: virtual class std::basic_streambuf<char,struct std::char_traits<char> > * __thiscall std::basic_filebuf<char,struct std::char_traits<char> >::setbuf(char *,__int64)" (?setbuf@?$basic_filebuf@DU?$char_traits@D@std@@@std@@MAEPAV?$basic_streambuf@DU?$char_traits@D@std@@@2@PAD_J@Z).
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ _setvbuf.
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ _setvbuf.
+libcpmt.lib(cin.obj) : error LNK2019: ссылка на неразрешенный внешний символ _ungetc в функции "bool __cdecl std::_Ungetc<char>(char const &,struct _iobuf *)" (??$_Ungetc@D@std@@YA_NABDPAU_iobuf@@@Z).
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ _ungetc.
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ _ungetc.
+libcpmt.lib(cin.obj) : error LNK2019: ссылка на неразрешенный внешний символ __lock_file в функции "public: virtual void __thiscall std::basic_filebuf<char,struct std::char_traits<char> >::_Lock(void)" (?_Lock@?$basic_filebuf@DU?$char_traits@D@std@@@std@@UAEXXZ).
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ __lock_file.
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ __lock_file.
+libcpmt.lib(cin.obj) : error LNK2019: ссылка на неразрешенный внешний символ __unlock_file в функции "public: virtual void __thiscall std::basic_filebuf<char,struct std::char_traits<char> >::_Unlock(void)" (?_Unlock@?$basic_filebuf@DU?$char_traits@D@std@@@std@@UAEXXZ).
+libcpmt.lib(cout.obj) : error LNK2001: неразрешенный внешний символ __unlock_file.
+libcpmt.lib(cerr.obj) : error LNK2001: неразрешенный внешний символ __unlock_file.
+libcpmt.lib(locale.obj) : error LNK2019: ссылка на неразрешенный внешний символ _realloc в функции "private: void __thiscall std::locale::_Locimp::_Addfac(class std::locale::facet *,unsigned int)" (?_Addfac@_Locimp@locale@std@@AAEXPAVfacet@23@I@Z).
+libcpmt.lib(locale.obj) : error LNK2019: ссылка на неразрешенный внешний символ _strtof в функции "float __cdecl std::_Stofx_v3(char const *,char * *,int *)" (?_Stofx_v3@std@@YAMPBDPAPADPAH@Z).
+libcpmt.lib(wlocale.obj) : error LNK2001: неразрешенный внешний символ _strtof.
+libcpmt.lib(locale.obj) : error LNK2019: ссылка на неразрешенный внешний символ _strtod в функции "double __cdecl std::_Stodx_v3(char const *,char * *,int *)" (?_Stodx_v3@std@@YANPBDPAPADPAH@Z).
+libcpmt.lib(wlocale.obj) : error LNK2001: неразрешенный внешний символ _strtod.
+libcpmt.lib(xlocale.obj) : error LNK2001: неразрешенный внешний символ _strtod.
+libcpmt.lib(iosptrs.obj) : error LNK2019: ссылка на неразрешенный внешний символ _abort в функции "void __cdecl _Atexit(void (__cdecl*)(void))" (?_Atexit@@YAXP6AXXZ@Z).
+libcpmt.lib(StlLCMapStringA.obj) : error LNK2019: ссылка на неразрешенный внешний символ ___strncnt в функции ___crtLCMapStringA.
+libcpmt.lib(StlCompareStringA.obj) : error LNK2001: неразрешенный внешний символ ___strncnt.
+libcpmt.lib(vector_algorithms.obj) : error LNK2019: ссылка на неразрешенный внешний символ _memchr в функции ___std_find_trivial_unsized_1@8.
+libcpmt.lib(xstoul.obj) : error LNK2001: неразрешенный внешний символ _memchr.
+libcpmt.lib(xstoull.obj) : error LNK2001: неразрешенный внешний символ _memchr.
+libcpmt.lib(wlocale.obj) : error LNK2019: ссылка на неразрешенный внешний символ __Getdays в функции "protected: void __thiscall std::time_get<unsigned short,class std::istreambuf_iterator<unsigned short,struct std::char_traits<unsigned short> > >::_Getvals<unsigned short>(unsigned short,class std::_Locinfo const &)" (??$_Getvals@G@?$time_get@GV?$istreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@IAEXGABV_Locinfo@1@@Z).
+libcpmt.lib(xlocale.obj) : error LNK2001: неразрешенный внешний символ __Getdays.
+    Указание на символы, которые определены и могут подойти:
+      "public: char const * __thiscall std::_Locinfo::_Getdays(void)const " (?_Getdays@_Locinfo@std@@QBEPBDXZ)
+libcpmt.lib(wlocale.obj) : error LNK2019: ссылка на неразрешенный внешний символ __Getmonths в функции "protected: void __thiscall std::time_get<unsigned short,class std::istreambuf_iterator<unsigned short,struct std::char_traits<unsigned short> > >::_Getvals<unsigned short>(unsigned short,class std::_Locinfo const &)" (??$_Getvals@G@?$time_get@GV?$istreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@IAEXGABV_Locinfo@1@@Z).
+libcpmt.lib(xlocale.obj) : error LNK2001: неразрешенный внешний символ __Getmonths.
+    Указание на символы, которые определены и могут подойти:
+      "public: char const * __thiscall std::_Locinfo::_Getmonths(void)const " (?_Getmonths@_Locinfo@std@@QBEPBDXZ)
+libcpmt.lib(wlocale.obj) : error LNK2019: ссылка на неразрешенный внешний символ __W_Getdays в функции "protected: void __thiscall std::time_get<wchar_t,class std::istreambuf_iterator<wchar_t,struct std::char_traits<wchar_t> > >::_Getvals<wchar_t>(wchar_t,class std::_Locinfo const &)" (??$_Getvals@_W@?$time_get@_WV?$istreambuf_iterator@_WU?$char_traits@_W@std@@@std@@@std@@IAEX_WABV_Locinfo@1@@Z).
+    Указание на символы, которые определены и могут подойти:
+      "public: unsigned short const * __thiscall std::_Locinfo::_W_Getdays(void)const " (?_W_Getdays@_Locinfo@std@@QBEPBGXZ)
+libcpmt.lib(wlocale.obj) : error LNK2019: ссылка на неразрешенный внешний символ __W_Getmonths в функции "protected: void __thiscall std::time_get<wchar_t,class std::istreambuf_iterator<wchar_t,struct std::char_traits<wchar_t> > >::_Getvals<wchar_t>(wchar_t,class std::_Locinfo const &)" (??$_Getvals@_W@?$time_get@_WV?$istreambuf_iterator@_WU?$char_traits@_W@std@@@std@@@std@@IAEX_WABV_Locinfo@1@@Z).
+    Указание на символы, которые определены и могут подойти:
+      "public: unsigned short const * __thiscall std::_Locinfo::_W_Getmonths(void)const " (?_W_Getmonths@_Locinfo@std@@QBEPBGXZ)
+libcpmt.lib(wlocale.obj) : error LNK2019: ссылка на неразрешенный внешний символ __W_Gettnames в функции "public: __thiscall std::time_put<unsigned short,class std::ostreambuf_iterator<unsigned short,struct std::char_traits<unsigned short> > >::time_put<unsigned short,class std::ostreambuf_iterator<unsigned short,struct std::char_traits<unsigned short> > >(class std::_Locinfo const &,unsigned int)" (??0?$time_put@GV?$ostreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@QAE@ABV_Locinfo@1@I@Z).
+    Указание на символы, которые определены и могут подойти:
+      "public: class std::_Timevec __thiscall std::_Locinfo::_W_Gettnames(void)const " (?_W_Gettnames@_Locinfo@std@@QBE?AV_Timevec@2@XZ)
+libcpmt.lib(wlocale.obj) : error LNK2019: ссылка на неразрешенный внешний символ __Wcsftime в функции "protected: virtual class std::ostreambuf_iterator<unsigned short,struct std::char_traits<unsigned short> > __thiscall std::time_put<unsigned short,class std::ostreambuf_iterator<unsigned short,struct std::char_traits<unsigned short> > >::do_put(class std::ostreambuf_iterator<unsigned short,struct std::char_traits<unsigned short> >,class std::ios_base &,unsigned short,struct tm const *,char,char)const " (?do_put@?$time_put@GV?$ostreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@MBE?AV?$ostreambuf_iterator@GU?$char_traits@G@std@@@2@V32@AAVios_base@2@GPBUtm@@DD@Z).
+libcpmt.lib(xlocale.obj) : error LNK2019: ссылка на неразрешенный внешний символ __Gettnames в функции "public: __thiscall std::time_put<char,class std::ostreambuf_iterator<char,struct std::char_traits<char> > >::time_put<char,class std::ostreambuf_iterator<char,struct std::char_traits<char> > >(class std::_Locinfo const &,unsigned int)" (??0?$time_put@DV?$ostreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@QAE@ABV_Locinfo@1@I@Z).
+    Указание на символы, которые определены и могут подойти:
+      "public: class std::_Timevec __thiscall std::_Locinfo::_Gettnames(void)const " (?_Gettnames@_Locinfo@std@@QBE?AV_Timevec@2@XZ)
+libcpmt.lib(xlocale.obj) : error LNK2019: ссылка на неразрешенный внешний символ __Strftime в функции "protected: virtual class std::ostreambuf_iterator<char,struct std::char_traits<char> > __thiscall std::time_put<char,class std::ostreambuf_iterator<char,struct std::char_traits<char> > >::do_put(class std::ostreambuf_iterator<char,struct std::char_traits<char> >,class std::ios_base &,char,struct tm const *,char,char)const " (?do_put@?$time_put@DV?$ostreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@MBE?AV?$ostreambuf_iterator@DU?$char_traits@D@std@@@2@V32@AAVios_base@2@DPBUtm@@DD@Z).
+libcpmt.lib(xstoul.obj) : error LNK2019: ссылка на неразрешенный внешний символ _tolower в функции __Stoulx.
+libcpmt.lib(xstoull.obj) : error LNK2001: неразрешенный внешний символ _tolower.
+    Указание на символы, которые определены и могут подойти:
+      "public: char __thiscall std::ctype<char>::tolower(char)const " (?tolower@?$ctype@D@std@@QBEDD@Z)
+      "public: unsigned short __thiscall std::ctype<unsigned short>::tolower(unsigned short)const " (?tolower@?$ctype@G@std@@QBEGG@Z)
+      "public: wchar_t __thiscall std::ctype<wchar_t>::tolower(wchar_t)const " (?tolower@?$ctype@_W@std@@QBE_W_W@Z)
+libcpmt.lib(xstrcoll.obj) : error LNK2019: ссылка на неразрешенный внешний символ ____lc_collate_cp_func в функции __Getcoll.
+libcpmt.lib(xstrxfrm.obj) : error LNK2001: неразрешенный внешний символ ____lc_collate_cp_func.
+libcpmt.lib(StlCompareStringW.obj) : error LNK2019: ссылка на неразрешенный внешний символ _wcsnlen в функции ___crtCompareStringW.
+libcpmt.lib(StlLCMapStringW.obj) : error LNK2001: неразрешенный внешний символ _wcsnlen.
+LIBCMT.lib(new_scalar.obj) : error LNK2019: ссылка на неразрешенный внешний символ __callnewh в функции "void * __cdecl operator new(unsigned int)" (??2@YAPAXI@Z).
+LIBCMT.lib(utility.obj) : error LNK2019: ссылка на неразрешенный внешний символ ___vcrt_initialize в функции ___scrt_initialize_crt.
+LIBCMT.lib(utility.obj) : error LNK2019: ссылка на неразрешенный внешний символ ___vcrt_uninitialize в функции ___scrt_initialize_crt.
+LIBCMT.lib(utility.obj) : error LNK2019: ссылка на неразрешенный внешний символ ___vcrt_uninitialize_critical в функции ___scrt_dllmain_uninitialize_critical.
+LIBCMT.lib(utility.obj) : error LNK2019: ссылка на неразрешенный внешний символ ___vcrt_thread_attach в функции ___scrt_dllmain_crt_thread_attach.
+LIBCMT.lib(utility.obj) : error LNK2019: ссылка на неразрешенный внешний символ ___vcrt_thread_detach в функции ___scrt_dllmain_crt_thread_attach.
+LIBCMT.lib(utility.obj) : error LNK2019: ссылка на неразрешенный внешний символ __seh_filter_dll в функции ___scrt_dllmain_exception_filter.
+LIBCMT.lib(utility.obj) : error LNK2019: ссылка на неразрешенный внешний символ __is_c_termination_complete в функции ___scrt_dllmain_uninitialize_c.
+LIBCMT.lib(utility.obj) : error LNK2019: ссылка на неразрешенный внешний символ __configure_narrow_argv в функции "public: static int __cdecl __scrt_narrow_argv_policy::configure_argv(void)" (?configure_argv@__scrt_narrow_argv_policy@@SAHXZ).
+LIBCMT.lib(utility.obj) : error LNK2019: ссылка на неразрешенный внешний символ __initialize_narrow_environment в функции "public: static int __cdecl __scrt_narrow_environment_policy::initialize_environment(void)" (?initialize_environment@__scrt_narrow_environment_policy@@SAHXZ).
+LIBCMT.lib(utility.obj) : error LNK2019: ссылка на неразрешенный внешний символ __initialize_onexit_table в функции ___scrt_dllmain_before_initialize_c.
+LIBCMT.lib(utility.obj) : error LNK2019: ссылка на неразрешенный внешний символ __register_onexit_function в функции __onexit.
+LIBCMT.lib(utility.obj) : error LNK2019: ссылка на неразрешенный внешний символ __execute_onexit_table в функции ___scrt_dllmain_uninitialize_c.
+LIBCMT.lib(utility.obj) : error LNK2019: ссылка на неразрешенный внешний символ __crt_atexit в функции __onexit.
+LIBCMT.lib(utility.obj) : error LNK2019: ссылка на неразрешенный внешний символ __crt_at_quick_exit в функции _at_quick_exit.
+LIBCMT.lib(utility.obj) : error LNK2019: ссылка на неразрешенный внешний символ ___acrt_initialize в функции ___scrt_initialize_crt.
+LIBCMT.lib(utility.obj) : error LNK2019: ссылка на неразрешенный внешний символ ___acrt_uninitialize в функции ___scrt_uninitialize_crt.
+LIBCMT.lib(utility.obj) : error LNK2019: ссылка на неразрешенный внешний символ ___acrt_uninitialize_critical в функции ___scrt_dllmain_uninitialize_critical.
+LIBCMT.lib(utility.obj) : error LNK2019: ссылка на неразрешенный внешний символ ___acrt_thread_attach в функции ___scrt_dllmain_crt_thread_attach.
+LIBCMT.lib(utility.obj) : error LNK2019: ссылка на неразрешенный внешний символ ___acrt_thread_detach в функции ___scrt_dllmain_crt_thread_detach.
+LIBCMT.lib(utility.obj) : error LNK2019: ссылка на неразрешенный внешний символ __cexit в функции ___scrt_dllmain_uninitialize_c.
+LIBCMT.lib(utility.obj) : error LNK2019: ссылка на неразрешенный внешний символ __except_handler4 в функции ___scrt_is_nonwritable_in_current_image.
+LIBCMT.lib(utility_desktop.obj) : error LNK2019: ссылка на неразрешенный внешний символ _terminate в функции ___scrt_unhandled_exception_filter@4.
+LIBCMT.lib(utility_desktop.obj) : error LNK2019: ссылка на неразрешенный внешний символ ___current_exception в функции ___scrt_unhandled_exception_filter@4.
+LIBCMT.lib(utility_desktop.obj) : error LNK2019: ссылка на неразрешенный внешний символ ___current_exception_context в функции ___scrt_unhandled_exception_filter@4.
+E:\пи\2 курс\курсовая кпо\PAS-2026\Debug\Assembler.exe : fatal error LNK1120: неразрешенных внешних элементов: 91

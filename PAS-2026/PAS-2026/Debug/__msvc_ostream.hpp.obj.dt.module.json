@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Debug\\__msvc_ostream.hpp.obj.dt.obj",
+            "outputs": [
+                "Debug\\__msvc_ostream.hpp.obj.dt.module.json",
+                "Debug\\__msvc_ostream.hpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

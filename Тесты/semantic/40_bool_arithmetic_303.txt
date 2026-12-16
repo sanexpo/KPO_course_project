@@ -1,0 +1,4 @@
+func int16 main() do
+    dec bool flag = t;
+    return flag + flag;
+done

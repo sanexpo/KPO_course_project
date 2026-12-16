@@ -1,0 +1,57 @@
+Шаг : Правило             Входная лента                 Стек               
+0   : S->ftHS             fti(di){rl;}ftm(){rl;}$       S$                  
+0   : SAVESTATE:          1
+0   :                     fti(di){rl;}ftm(){rl;}$       ftHS$               
+1   :                     ti(di){rl;}ftm(){rl;}$        tHS$                
+2   :                     i(di){rl;}ftm(){rl;}$         HS$                 
+3   : H->i(){N            i(di){rl;}ftm(){rl;}$         HS$                 
+3   : SAVESTATE:          2
+3   :                     i(di){rl;}ftm(){rl;}$         i(){NS$             
+4   :                     (di){rl;}ftm(){rl;}$          (){NS$              
+5   :                     di){rl;}ftm(){rl;}$           ){NS$               
+6   : TS_NOK/NS_NORULECHAIN
+6   : RESSTATE            
+6   :                     i(di){rl;}ftm(){rl;}$         HS$                 
+7   : H->i(F{N            i(di){rl;}ftm(){rl;}$         HS$                 
+7   : SAVESTATE:          2
+7   :                     i(di){rl;}ftm(){rl;}$         i(F{NS$             
+8   :                     (di){rl;}ftm(){rl;}$          (F{NS$              
+9   :                     di){rl;}ftm(){rl;}$           F{NS$               
+10  : F->dti)             di){rl;}ftm(){rl;}$           F{NS$               
+10  : SAVESTATE:          3
+10  :                     di){rl;}ftm(){rl;}$           dti){NS$            
+11  :                     i){rl;}ftm(){rl;}$            ti){NS$             
+12  : TS_NOK/NS_NORULECHAIN
+12  : RESSTATE            
+12  :                     di){rl;}ftm(){rl;}$           F{NS$               
+13  : F->dti,F            di){rl;}ftm(){rl;}$           F{NS$               
+13  : SAVESTATE:          3
+13  :                     di){rl;}ftm(){rl;}$           dti,F{NS$           
+14  :                     i){rl;}ftm(){rl;}$            ti,F{NS$            
+15  : TS_NOK/NS_NORULECHAIN
+15  : RESSTATE            
+15  :                     di){rl;}ftm(){rl;}$           F{NS$               
+16  : TNS_NORULECHAIN/NS_NORULE
+16  : RESSTATE            
+16  :                     i(di){rl;}ftm(){rl;}$         HS$                 
+17  : TNS_NORULECHAIN/NS_NORULE
+17  : RESSTATE            
+17  :                     fti(di){rl;}ftm(){rl;}$       S$                  
+18  : S->ftm(){NP         fti(di){rl;}ftm(){rl;}$       S$                  
+18  : SAVESTATE:          1
+18  :                     fti(di){rl;}ftm(){rl;}$       ftm(){NP$           
+19  :                     ti(di){rl;}ftm(){rl;}$        tm(){NP$            
+20  :                     i(di){rl;}ftm(){rl;}$         m(){NP$             
+21  : TS_NOK/NS_NORULECHAIN
+21  : RESSTATE            
+21  :                     fti(di){rl;}ftm(){rl;}$       S$                  
+22  : S->ftm(){N          fti(di){rl;}ftm(){rl;}$       S$                  
+22  : SAVESTATE:          1
+22  :                     fti(di){rl;}ftm(){rl;}$       ftm(){N$            
+23  :                     ti(di){rl;}ftm(){rl;}$        tm(){N$             
+24  :                     i(di){rl;}ftm(){rl;}$         m(){N$              
+25  : TS_NOK/NS_NORULECHAIN
+25  : RESSTATE            
+25  :                     fti(di){rl;}ftm(){rl;}$       S$                  
+26  : TNS_NORULECHAIN/NS_NORULE
+27  : ------>NS_NORULE    

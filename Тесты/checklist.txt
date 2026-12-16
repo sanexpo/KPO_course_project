@@ -1,0 +1,123 @@
+﻿Лексический анализ
+01_types_and_literals.txt — без ошибки
+02_operators.txt — без ошибки
+03_names_comments_whitespace.txt — без ошибки
+04_invalid_character_111.txt — 111, недопустимый символ
+05_unclosed_string_113.txt — 113, незакрытая строка
+06_unknown_lexeme_120.txt — 120, неопознанная лексема
+07_integer_out_of_range_123.txt — 123, число вне диапазона int32
+08_string_too_long_124.txt — 124, строка длиннее 255 символов
+09_invalid_escape_129.txt — 129, неизвестная управляющая последовательность
+10_invalid_char_literal_130.txt — 130, символьный литерал из двух символов
+11_invalid_control_111.txt — 111, управляющий байт 01 запрещён даже внутри строки
+12_unclosed_char_113.txt — 113, незакрытый символьный литерал
+13_non_decimal_literal_120.txt — 120, шестнадцатеричная запись 0x10 отклоняется
+14_empty_string.txt — без ошибки
+15_empty_char_130.txt — 130, пустой символьный литерал
+16_unknown_operator_120.txt — 120, одиночный знак восклицания не образует лексему
+17_tokens_without_spaces.txt — без ошибки
+18_comment_at_eof.txt — без ошибки
+19_identifier_bad_symbol_111.txt — 111, запрещённый символ внутри идентификатора
+20_identifier_cut_to_15.txt — без ошибки
+21_keyword_as_name.txt — без ошибки
+22_lexeme_table_overflow_127.txt — 127, переполнение таблицы лексем повторяющимся литералом
+23_id_table_overflow_128.txt — 128, переполнение таблицы идентификаторов разными литералами
+24_string_length_255.txt — без ошибки
+25_int32_minimum.txt — без ошибки
+26_int32_below_minimum_123.txt — 123, число меньше нижней границы int32
+27_block_keywords.txt — без ошибки
+28_shift_and_signed_literal.txt — без ошибки
+29_legacy_open_brace_120.txt — 120, фигурная скобка вместо do отклоняется
+30_legacy_close_brace_120.txt — 120, фигурная скобка вместо done отклоняется
+31_legacy_left_shift_120.txt — 120, старая стрелка отклоняется даже рядом с числом
+32_legacy_right_shift_120.txt — 120, старая стрелка сдвига вправо отклоняется
+33_decimal_leading_zero.txt — без ошибки
+
+Синтаксический анализ
+01_functions_around_main.txt — без ошибки
+02_nested_conditions_and_calls.txt — без ошибки
+03_missing_main_600.txt — 600, нет функции main
+04_duplicate_main_600.txt — 600, две функции main
+05_standalone_block_601.txt — 601, самостоятельный блок внутри функции
+06_missing_expression_602.txt — 602, после return отсутствует выражение
+07_malformed_parameter_603.txt — 603, формальный параметр без dec
+08_missing_argument_604.txt — 604, в вызове после запятой пропущен аргумент
+09_top_level_statement.txt — 6xx (в журнале 600), нарушена структура — объявление вне функции
+10_missing_function_body.txt — 6xx (в журнале 600), у функции отсутствует тело
+11_missing_variable_type.txt — 6xx (в журнале 601), пропущен тип переменной
+12_missing_function_type.txt — 6xx (в журнале 600), пропущен тип функции
+13_parameter_missing_name.txt — 6xx (в журнале 603, 600), у формального параметра пропущено имя
+14_parameter_missing_type.txt — 6xx (в журнале 603, 600), у формального параметра пропущен тип
+15_parameters_missing_comma.txt — 6xx (в журнале 603, 600), в списке формальных параметров пропущена запятая
+16_missing_round_bracket.txt — 6xx (в журнале 602), в выражении пропущена круглая скобка
+17_missing_done.txt — 6xx (в журнале 601, 602), тело функции без закрывающего done
+18_missing_square_bracket.txt — 6xx (в журнале 601), у print пропущена квадратная скобка
+19_extra_operator.txt — 6xx (в журнале 602), два бинарных оператора подряд
+20_arguments_missing_comma.txt — 6xx (в журнале 604), в вызове пропущена запятая между аргументами
+21_is_without_otherwise.txt — без ошибки
+22_condition_without_parentheses.txt — 6xx (в журнале 601, 600), условие is записано без круглых скобок
+23_missing_return.txt — 601, функция не возвращает значение — нет инструкции return
+24_return_without_value.txt — 602, у return отсутствует возвращаемое выражение
+25_keyword_as_identifier.txt — 6xx (в журнале 601), ключевое слово otherwise использовано как имя
+26_semantic_error_valid_syntax.txt — без ошибки
+27_missing_is_do.txt — 6xx (в журнале 602), у первой ветви пропущено do
+28_missing_otherwise_do.txt — 6xx (в журнале 601), после otherwise пропущено do
+29_missing_done_before_otherwise.txt — 6xx (в журнале 601), перед otherwise не закрыта первая ветвь
+30_orphan_otherwise.txt — 6xx (в журнале 601, 600), ветвь otherwise стоит без is
+31_duplicate_otherwise.txt — 6xx (в журнале 601), у одного is две ветви otherwise
+32_missing_otherwise_done.txt — 6xx (в журнале 601), у второй ветви пропущено done
+33_legacy_is_not.txt — 6xx (в журнале 601), старая форма is not отклоняется
+34_detached_otherwise.txt — 6xx (в журнале 601), между первой ветвью и otherwise есть другая инструкция
+
+Семантический анализ
+01_success_control.txt — без ошибки
+02_300_unknown.txt — 300, необъявленная переменная
+03_300_scope.txt — 300, переменная использована за пределами её функции
+04_301_duplicate.txt — 301, повторное объявление в одной области видимости
+05_301_branches.txt — 301, одинаковые имена в ветках одной функции
+06_302_duplicate_function.txt — 302, две функции с одинаковым именем
+07_303_operator.txt — 303, строка участвует в арифметическом сложении
+08_303_logic.txt — 303, целое число участвует в логической операции
+09_303_shift.txt — 303, сдвиг недопустим для char
+10_304_count.txt — 304, число аргументов не совпадает с сигнатурой
+11_305_argument.txt — 305, тип аргумента библиотечной функции не совпадает
+12_306_assignment.txt — 306, несовместимый тип в инициализаторе
+13_307_return.txt — 307, тип возвращаемого выражения отличается от типа функции
+14_308_zero.txt — 308, деление на ноль в вычислимом выражении
+15_308_constant_variable.txt — 308, деление на переменную с известным нулевым значением
+16_308_branch_merge.txt — 308, в обеих ветках переменная получает ноль
+17_309_literal_range.txt — 309, литерал 128 вне диапазона int8
+18_309_expression_range.txt — 309, результат 100 плюс 50 вне диапазона int8
+19_309_int32_range.txt — 309, результат выше максимума int32
+20_309_argument_range.txt — 309, литерал вне диапазона типа параметра int8
+21_310_condition.txt — 310, строка использована в условии is
+22_311_main.txt — 311, у main неверный тип результата
+23_312_library.txt — 312, имя переменной конфликтует со стандартной функцией
+24_312_library_function.txt — 312, имя пользовательской функции совпадает со стандартным
+25_313_unknown_call.txt — 313, вызов несуществующей функции
+26_313_forward_call.txt — 313, вызов функции до её объявления
+27_314_not_callable.txt — 314, попытка вызвать переменную
+28_success_context.txt — без ошибки
+29_success_update.txt — без ошибки
+30_success_unknown.txt — без ошибки
+31_success_scope.txt — без ошибки
+32_success_merge.txt — без ошибки
+33_success_after_main.txt — без ошибки
+34_assoc.txt — без ошибки
+35_numeric_hint.txt — без ошибки
+36_type_nested_call.txt — без ошибки
+37_known_after_return.txt — 308, после return остаётся только продолжающаяся ветка
+38_read_unknown_300.txt — 300, в read указана необъявленная переменная
+39_mixed_integer_operands_303.txt — 303, арифметика с операндами разных целочисленных типов
+40_bool_arithmetic_303.txt — 303, тип bool недопустим в арифметике
+41_wrong_assignment_306.txt — 306, несовместимый тип в обычном присваивании
+42_int16_range_309.txt — 309, литерал 32768 выходит за диапазон int16
+43_zero_literal_308.txt — 308, деление непосредственно на литерал ноль
+44_parameter_type_305.txt — 305, фактический аргумент пользовательской функции имеет неверный тип
+45_library_parameter_name_312.txt — 312, имя параметра конфликтует со стандартной функцией
+46_308_shift_left.txt — 308, сложение выполняется до shl, результат сдвига равен 8
+47_308_shift_right.txt — 308, сдвиг 8 shr 1 даёт 4
+48_false_without_otherwise.txt — без ошибки
+49_308_true_without_otherwise.txt — 308, при истинном условии учитывается присваивание из единственной ветви
+50_unknown_without_otherwise.txt — без ошибки
+51_308_return_without_otherwise.txt — 308, после return в единственной ветви возможен путь, на котором она пропущена

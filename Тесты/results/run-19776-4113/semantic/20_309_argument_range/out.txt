@@ -1,0 +1,1 @@
+func int8 demo(dec int8 x) do|return x;|done|func int16 main() do|demo(128);|return 0;|done|

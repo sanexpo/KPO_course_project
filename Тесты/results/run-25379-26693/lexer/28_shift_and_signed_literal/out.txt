@@ -1,0 +1,1 @@
+func int16 main() do|return 8 shl -1 shr -1;|done|

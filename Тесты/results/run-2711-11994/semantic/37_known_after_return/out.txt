@@ -1,0 +1,1 @@
+func int16 main() do|dec int16 zero = 1;|dec bool flag;|read[flag];|is (flag) do|return 1;|done otherwise do|zero = 0;|done|return 10 / zero;|done|

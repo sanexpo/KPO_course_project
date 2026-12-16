@@ -1,0 +1,15 @@
+func int16 sum(dec int16 lhs, dec int16 rhs) do
+    return lhs + rhs;
+done
+
+func int16 main() do
+    dec int16 value;
+    read[value];
+    value = sum(value, 3);
+    print["Result: ", value];
+    return 0;
+done
+
+func int16 zero() do
+    return 0;
+done

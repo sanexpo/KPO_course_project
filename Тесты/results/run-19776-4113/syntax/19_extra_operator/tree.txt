@@ -1,0 +1,147 @@
+Шаг : Правило             Входная лента                 Стек               
+0   : S->ftHS             ftm(){rlvvl;}$                S$                  
+0   : SAVESTATE:          1
+0   :                     ftm(){rlvvl;}$                ftHS$               
+1   :                     tm(){rlvvl;}$                 tHS$                
+2   :                     m(){rlvvl;}$                  HS$                 
+3   : TNS_NORULECHAIN/NS_NORULE
+3   : RESSTATE            
+3   :                     ftm(){rlvvl;}$                S$                  
+4   : S->ftm(){NP         ftm(){rlvvl;}$                S$                  
+4   : SAVESTATE:          1
+4   :                     ftm(){rlvvl;}$                ftm(){NP$           
+5   :                     tm(){rlvvl;}$                 tm(){NP$            
+6   :                     m(){rlvvl;}$                  m(){NP$             
+7   :                     (){rlvvl;}$                   (){NP$              
+8   :                     ){rlvvl;}$                    ){NP$               
+9   :                     {rlvvl;}$                     {NP$                
+10  :                     rlvvl;}$                      NP$                 
+11  : N->rE;}             rlvvl;}$                      NP$                 
+11  : SAVESTATE:          2
+11  :                     rlvvl;}$                      rE;}P$              
+12  :                     lvvl;}$                       E;}P$               
+13  : E->lM               lvvl;}$                       E;}P$               
+13  : SAVESTATE:          3
+13  :                     lvvl;}$                       lM;}P$              
+14  :                     vvl;}$                        M;}P$               
+15  : M->vE               vvl;}$                        M;}P$               
+15  : SAVESTATE:          4
+15  :                     vvl;}$                        vE;}P$              
+16  :                     vl;}$                         E;}P$               
+17  : TNS_NORULECHAIN/NS_NORULE
+17  : RESSTATE            
+17  :                     vvl;}$                        M;}P$               
+18  : TNS_NORULECHAIN/NS_NORULE
+18  : RESSTATE            
+18  :                     lvvl;}$                       E;}P$               
+19  : E->l                lvvl;}$                       E;}P$               
+19  : SAVESTATE:          3
+19  :                     lvvl;}$                       l;}P$               
+20  :                     vvl;}$                        ;}P$                
+21  : TS_NOK/NS_NORULECHAIN
+21  : RESSTATE            
+21  :                     lvvl;}$                       E;}P$               
+22  : TNS_NORULECHAIN/NS_NORULE
+22  : RESSTATE            
+22  :                     rlvvl;}$                      NP$                 
+23  : N->rE;N             rlvvl;}$                      NP$                 
+23  : SAVESTATE:          2
+23  :                     rlvvl;}$                      rE;NP$              
+24  :                     lvvl;}$                       E;NP$               
+25  : E->lM               lvvl;}$                       E;NP$               
+25  : SAVESTATE:          3
+25  :                     lvvl;}$                       lM;NP$              
+26  :                     vvl;}$                        M;NP$               
+27  : M->vE               vvl;}$                        M;NP$               
+27  : SAVESTATE:          4
+27  :                     vvl;}$                        vE;NP$              
+28  :                     vl;}$                         E;NP$               
+29  : TNS_NORULECHAIN/NS_NORULE
+29  : RESSTATE            
+29  :                     vvl;}$                        M;NP$               
+30  : TNS_NORULECHAIN/NS_NORULE
+30  : RESSTATE            
+30  :                     lvvl;}$                       E;NP$               
+31  : E->l                lvvl;}$                       E;NP$               
+31  : SAVESTATE:          3
+31  :                     lvvl;}$                       l;NP$               
+32  :                     vvl;}$                        ;NP$                
+33  : TS_NOK/NS_NORULECHAIN
+33  : RESSTATE            
+33  :                     lvvl;}$                       E;NP$               
+34  : TNS_NORULECHAIN/NS_NORULE
+34  : RESSTATE            
+34  :                     rlvvl;}$                      NP$                 
+35  : TNS_NORULECHAIN/NS_NORULE
+35  : RESSTATE            
+35  :                     ftm(){rlvvl;}$                S$                  
+36  : S->ftm(){N          ftm(){rlvvl;}$                S$                  
+36  : SAVESTATE:          1
+36  :                     ftm(){rlvvl;}$                ftm(){N$            
+37  :                     tm(){rlvvl;}$                 tm(){N$             
+38  :                     m(){rlvvl;}$                  m(){N$              
+39  :                     (){rlvvl;}$                   (){N$               
+40  :                     ){rlvvl;}$                    ){N$                
+41  :                     {rlvvl;}$                     {N$                 
+42  :                     rlvvl;}$                      N$                  
+43  : N->rE;}             rlvvl;}$                      N$                  
+43  : SAVESTATE:          2
+43  :                     rlvvl;}$                      rE;}$               
+44  :                     lvvl;}$                       E;}$                
+45  : E->lM               lvvl;}$                       E;}$                
+45  : SAVESTATE:          3
+45  :                     lvvl;}$                       lM;}$               
+46  :                     vvl;}$                        M;}$                
+47  : M->vE               vvl;}$                        M;}$                
+47  : SAVESTATE:          4
+47  :                     vvl;}$                        vE;}$               
+48  :                     vl;}$                         E;}$                
+49  : TNS_NORULECHAIN/NS_NORULE
+49  : RESSTATE            
+49  :                     vvl;}$                        M;}$                
+50  : TNS_NORULECHAIN/NS_NORULE
+50  : RESSTATE            
+50  :                     lvvl;}$                       E;}$                
+51  : E->l                lvvl;}$                       E;}$                
+51  : SAVESTATE:          3
+51  :                     lvvl;}$                       l;}$                
+52  :                     vvl;}$                        ;}$                 
+53  : TS_NOK/NS_NORULECHAIN
+53  : RESSTATE            
+53  :                     lvvl;}$                       E;}$                
+54  : TNS_NORULECHAIN/NS_NORULE
+54  : RESSTATE            
+54  :                     rlvvl;}$                      N$                  
+55  : N->rE;N             rlvvl;}$                      N$                  
+55  : SAVESTATE:          2
+55  :                     rlvvl;}$                      rE;N$               
+56  :                     lvvl;}$                       E;N$                
+57  : E->lM               lvvl;}$                       E;N$                
+57  : SAVESTATE:          3
+57  :                     lvvl;}$                       lM;N$               
+58  :                     vvl;}$                        M;N$                
+59  : M->vE               vvl;}$                        M;N$                
+59  : SAVESTATE:          4
+59  :                     vvl;}$                        vE;N$               
+60  :                     vl;}$                         E;N$                
+61  : TNS_NORULECHAIN/NS_NORULE
+61  : RESSTATE            
+61  :                     vvl;}$                        M;N$                
+62  : TNS_NORULECHAIN/NS_NORULE
+62  : RESSTATE            
+62  :                     lvvl;}$                       E;N$                
+63  : E->l                lvvl;}$                       E;N$                
+63  : SAVESTATE:          3
+63  :                     lvvl;}$                       l;N$                
+64  :                     vvl;}$                        ;N$                 
+65  : TS_NOK/NS_NORULECHAIN
+65  : RESSTATE            
+65  :                     lvvl;}$                       E;N$                
+66  : TNS_NORULECHAIN/NS_NORULE
+66  : RESSTATE            
+66  :                     rlvvl;}$                      N$                  
+67  : TNS_NORULECHAIN/NS_NORULE
+67  : RESSTATE            
+67  :                     ftm(){rlvvl;}$                S$                  
+68  : TNS_NORULECHAIN/NS_NORULE
+69  : ------>NS_NORULE    

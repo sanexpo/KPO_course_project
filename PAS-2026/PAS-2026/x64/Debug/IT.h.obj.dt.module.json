@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\IT.obj",
+            "outputs": [
+                "x64\\Debug\\IT.h.obj.dt.module.json",
+                "x64\\Debug\\IT.h.obj.dt.d.json",
+                "x64\\Debug\\PAS-2026.pch"
+            ],
+            "requires": []
+        }
+    ]
+}

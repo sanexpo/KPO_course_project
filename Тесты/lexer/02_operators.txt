@@ -1,0 +1,12 @@
+func int16 main() do
+    dec int16 x = 8;
+    x = (1 + 2 - 3) * 4 / 2;
+    x = x shl 1;
+    x = x shr 1;
+    is (x < 1 and x <= 2 or x > 3 and x >= 4 and x != 0 and not (x == 3)) do
+        print[x];
+    done otherwise do
+        print[0];
+    done
+    return 0;
+done

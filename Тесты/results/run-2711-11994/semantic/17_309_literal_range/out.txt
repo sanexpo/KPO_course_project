@@ -1,0 +1,1 @@
+func int16 main() do|dec int8 x = 128;|return 0;|done|

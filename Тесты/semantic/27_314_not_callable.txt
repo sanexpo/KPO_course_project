@@ -1,0 +1,5 @@
+func int16 main() do
+    dec int16 x;
+    x();
+    return 0;
+done

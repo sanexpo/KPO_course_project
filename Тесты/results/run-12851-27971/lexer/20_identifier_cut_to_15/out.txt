@@ -1,0 +1,1 @@
+func int16 main() do|dec int16 ABCDEFGHIJKLMNOextra = 1;|return ABCDEFGHIJKLMNO;|done|

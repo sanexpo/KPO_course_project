@@ -1,0 +1,49 @@
+Шаг : Правило             Входная лента                 Стек               
+0   : S->ftHS             ftm(){di=l;rl;}$              S$                  
+0   : SAVESTATE:          1
+0   :                     ftm(){di=l;rl;}$              ftHS$               
+1   :                     tm(){di=l;rl;}$               tHS$                
+2   :                     m(){di=l;rl;}$                HS$                 
+3   : TNS_NORULECHAIN/NS_NORULE
+3   : RESSTATE            
+3   :                     ftm(){di=l;rl;}$              S$                  
+4   : S->ftm(){NP         ftm(){di=l;rl;}$              S$                  
+4   : SAVESTATE:          1
+4   :                     ftm(){di=l;rl;}$              ftm(){NP$           
+5   :                     tm(){di=l;rl;}$               tm(){NP$            
+6   :                     m(){di=l;rl;}$                m(){NP$             
+7   :                     (){di=l;rl;}$                 (){NP$              
+8   :                     ){di=l;rl;}$                  ){NP$               
+9   :                     {di=l;rl;}$                   {NP$                
+10  :                     di=l;rl;}$                    NP$                 
+11  : N->dDN              di=l;rl;}$                    NP$                 
+11  : SAVESTATE:          2
+11  :                     di=l;rl;}$                    dDNP$               
+12  :                     i=l;rl;}$                     DNP$                
+13  : TNS_NORULECHAIN/NS_NORULE
+13  : RESSTATE            
+13  :                     di=l;rl;}$                    NP$                 
+14  : TNS_NORULECHAIN/NS_NORULE
+14  : RESSTATE            
+14  :                     ftm(){di=l;rl;}$              S$                  
+15  : S->ftm(){N          ftm(){di=l;rl;}$              S$                  
+15  : SAVESTATE:          1
+15  :                     ftm(){di=l;rl;}$              ftm(){N$            
+16  :                     tm(){di=l;rl;}$               tm(){N$             
+17  :                     m(){di=l;rl;}$                m(){N$              
+18  :                     (){di=l;rl;}$                 (){N$               
+19  :                     ){di=l;rl;}$                  ){N$                
+20  :                     {di=l;rl;}$                   {N$                 
+21  :                     di=l;rl;}$                    N$                  
+22  : N->dDN              di=l;rl;}$                    N$                  
+22  : SAVESTATE:          2
+22  :                     di=l;rl;}$                    dDN$                
+23  :                     i=l;rl;}$                     DN$                 
+24  : TNS_NORULECHAIN/NS_NORULE
+24  : RESSTATE            
+24  :                     di=l;rl;}$                    N$                  
+25  : TNS_NORULECHAIN/NS_NORULE
+25  : RESSTATE            
+25  :                     ftm(){di=l;rl;}$              S$                  
+26  : TNS_NORULECHAIN/NS_NORULE
+27  : ------>NS_NORULE    

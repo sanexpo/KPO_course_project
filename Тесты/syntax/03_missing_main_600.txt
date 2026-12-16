@@ -1,0 +1,3 @@
+func int16 zero() do
+    return 0;
+done

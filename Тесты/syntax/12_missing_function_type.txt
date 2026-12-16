@@ -1,0 +1,3 @@
+func main() do
+    return 0;
+done

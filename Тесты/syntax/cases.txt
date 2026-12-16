@@ -1,0 +1,34 @@
+01_functions_around_main.txt|0|Функции до и после main, вызов и ввод-вывод
+02_nested_conditions_and_calls.txt|0|Вложенные is в обеих ветвях, пустые блоки и вложенные вызовы
+03_missing_main_600.txt|600|Нет функции main
+04_duplicate_main_600.txt|600|Две функции main
+05_standalone_block_601.txt|601|Самостоятельный блок внутри функции
+06_missing_expression_602.txt|602|После return отсутствует выражение
+07_malformed_parameter_603.txt|603|Формальный параметр без dec
+08_missing_argument_604.txt|604|В вызове после запятой пропущен аргумент
+09_top_level_statement.txt|6xx|Нарушена структура — объявление вне функции
+10_missing_function_body.txt|6xx|У функции отсутствует тело
+11_missing_variable_type.txt|6xx|Пропущен тип переменной
+12_missing_function_type.txt|6xx|Пропущен тип функции
+13_parameter_missing_name.txt|6xx|У формального параметра пропущено имя
+14_parameter_missing_type.txt|6xx|У формального параметра пропущен тип
+15_parameters_missing_comma.txt|6xx|В списке формальных параметров пропущена запятая
+16_missing_round_bracket.txt|6xx|В выражении пропущена круглая скобка
+17_missing_done.txt|6xx|Тело функции без закрывающего done
+18_missing_square_bracket.txt|6xx|У print пропущена квадратная скобка
+19_extra_operator.txt|6xx|Два бинарных оператора подряд
+20_arguments_missing_comma.txt|6xx|В вызове пропущена запятая между аргументами
+21_is_without_otherwise.txt|0|Условие без необязательной ветви otherwise
+22_condition_without_parentheses.txt|6xx|Условие is записано без круглых скобок
+23_missing_return.txt|601|Функция не возвращает значение — нет инструкции return
+24_return_without_value.txt|602|У return отсутствует возвращаемое выражение
+25_keyword_as_identifier.txt|6xx|Ключевое слово otherwise использовано как имя
+26_semantic_error_valid_syntax.txt|0|Синтаксис допустим при необъявленном имени
+27_missing_is_do.txt|6xx|У первой ветви пропущено do
+28_missing_otherwise_do.txt|6xx|После otherwise пропущено do
+29_missing_done_before_otherwise.txt|6xx|Перед otherwise не закрыта первая ветвь
+30_orphan_otherwise.txt|6xx|Ветвь otherwise стоит без is
+31_duplicate_otherwise.txt|6xx|У одного is две ветви otherwise
+32_missing_otherwise_done.txt|6xx|У второй ветви пропущено done
+33_legacy_is_not.txt|6xx|Старая форма is not отклоняется
+34_detached_otherwise.txt|6xx|Между первой ветвью и otherwise есть другая инструкция

@@ -1,0 +1,81 @@
+Шаг : Правило             Входная лента                 Стек               
+0   : S->ftHS             ftm(){q(l)p[l];}rl;}$         S$                  
+0   : SAVESTATE:          1
+0   :                     ftm(){q(l)p[l];}rl;}$         ftHS$               
+1   :                     tm(){q(l)p[l];}rl;}$          tHS$                
+2   :                     m(){q(l)p[l];}rl;}$           HS$                 
+3   : TNS_NORULECHAIN/NS_NORULE
+3   : RESSTATE            
+3   :                     ftm(){q(l)p[l];}rl;}$         S$                  
+4   : S->ftm(){NP         ftm(){q(l)p[l];}rl;}$         S$                  
+4   : SAVESTATE:          1
+4   :                     ftm(){q(l)p[l];}rl;}$         ftm(){NP$           
+5   :                     tm(){q(l)p[l];}rl;}$          tm(){NP$            
+6   :                     m(){q(l)p[l];}rl;}$           m(){NP$             
+7   :                     (){q(l)p[l];}rl;}$            (){NP$              
+8   :                     ){q(l)p[l];}rl;}$             ){NP$               
+9   :                     {q(l)p[l];}rl;}$              {NP$                
+10  :                     q(l)p[l];}rl;}$               NP$                 
+11  : N->q(E){BJ          q(l)p[l];}rl;}$               NP$                 
+11  : SAVESTATE:          2
+11  :                     q(l)p[l];}rl;}$               q(E){BJP$           
+12  :                     (l)p[l];}rl;}$                (E){BJP$            
+13  :                     l)p[l];}rl;}$                 E){BJP$             
+14  : E->lM               l)p[l];}rl;}$                 E){BJP$             
+14  : SAVESTATE:          3
+14  :                     l)p[l];}rl;}$                 lM){BJP$            
+15  :                     )p[l];}rl;}$                  M){BJP$             
+16  : TNS_NORULECHAIN/NS_NORULE
+16  : RESSTATE            
+16  :                     l)p[l];}rl;}$                 E){BJP$             
+17  : E->l                l)p[l];}rl;}$                 E){BJP$             
+17  : SAVESTATE:          3
+17  :                     l)p[l];}rl;}$                 l){BJP$             
+18  :                     )p[l];}rl;}$                  ){BJP$              
+19  :                     p[l];}rl;}$                   {BJP$               
+20  : TS_NOK/NS_NORULECHAIN
+20  : RESSTATE            
+20  :                     l)p[l];}rl;}$                 E){BJP$             
+21  : TNS_NORULECHAIN/NS_NORULE
+21  : RESSTATE            
+21  :                     q(l)p[l];}rl;}$               NP$                 
+22  : TNS_NORULECHAIN/NS_NORULE
+22  : RESSTATE            
+22  :                     ftm(){q(l)p[l];}rl;}$         S$                  
+23  : S->ftm(){N          ftm(){q(l)p[l];}rl;}$         S$                  
+23  : SAVESTATE:          1
+23  :                     ftm(){q(l)p[l];}rl;}$         ftm(){N$            
+24  :                     tm(){q(l)p[l];}rl;}$          tm(){N$             
+25  :                     m(){q(l)p[l];}rl;}$           m(){N$              
+26  :                     (){q(l)p[l];}rl;}$            (){N$               
+27  :                     ){q(l)p[l];}rl;}$             ){N$                
+28  :                     {q(l)p[l];}rl;}$              {N$                 
+29  :                     q(l)p[l];}rl;}$               N$                  
+30  : N->q(E){BJ          q(l)p[l];}rl;}$               N$                  
+30  : SAVESTATE:          2
+30  :                     q(l)p[l];}rl;}$               q(E){BJ$            
+31  :                     (l)p[l];}rl;}$                (E){BJ$             
+32  :                     l)p[l];}rl;}$                 E){BJ$              
+33  : E->lM               l)p[l];}rl;}$                 E){BJ$              
+33  : SAVESTATE:          3
+33  :                     l)p[l];}rl;}$                 lM){BJ$             
+34  :                     )p[l];}rl;}$                  M){BJ$              
+35  : TNS_NORULECHAIN/NS_NORULE
+35  : RESSTATE            
+35  :                     l)p[l];}rl;}$                 E){BJ$              
+36  : E->l                l)p[l];}rl;}$                 E){BJ$              
+36  : SAVESTATE:          3
+36  :                     l)p[l];}rl;}$                 l){BJ$              
+37  :                     )p[l];}rl;}$                  ){BJ$               
+38  :                     p[l];}rl;}$                   {BJ$                
+39  : TS_NOK/NS_NORULECHAIN
+39  : RESSTATE            
+39  :                     l)p[l];}rl;}$                 E){BJ$              
+40  : TNS_NORULECHAIN/NS_NORULE
+40  : RESSTATE            
+40  :                     q(l)p[l];}rl;}$               N$                  
+41  : TNS_NORULECHAIN/NS_NORULE
+41  : RESSTATE            
+41  :                     ftm(){q(l)p[l];}rl;}$         S$                  
+42  : TNS_NORULECHAIN/NS_NORULE
+43  : ------>NS_NORULE    

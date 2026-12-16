@@ -1,0 +1,18 @@
+func int16 sum(dec int16 lhs, dec int16 rhs) do
+    return lhs + rhs;
+done
+
+func int16 main() do
+    dec int16 value = sum(sum(1, 2), 3);
+    is (value > 0) do
+        is (value == 6) do
+            print[value];
+        done otherwise do
+        done
+    done
+    otherwise do
+        is (value == 0) do
+        done
+    done
+    return 0;
+done

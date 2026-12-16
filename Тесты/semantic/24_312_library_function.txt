@@ -1,0 +1,7 @@
+func string str_concat() do
+    return "";
+done
+
+func int16 main() do
+    return 0;
+done

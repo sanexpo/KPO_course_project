@@ -1,0 +1,1 @@
+func int16 demo() do|return 0;|done|func int16 demo() do|return 1;|done|func int16 main() do|return 0;|done|

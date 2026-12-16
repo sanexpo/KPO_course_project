@@ -1,0 +1,1 @@
+func int16 main() do|dec char ch = 'a';|dec int16 x = ch shl 1;|return 0;|done|

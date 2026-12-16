@@ -1,0 +1,1 @@
+func int16 work(dec int16 a dec int16 b) do|return a;|done|func int16 main() do|return 0;|done|

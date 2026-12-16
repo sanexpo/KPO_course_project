@@ -1,0 +1,7 @@
+func int16 sum(dec int16 lhs, dec int16 rhs) do
+    return lhs + rhs;
+done
+
+func int16 main() do
+    return sum(1,);
+done

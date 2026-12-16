@@ -1,0 +1,4 @@
+func int16 main() do
+    dec int32 value = -2147483648;
+    return 08;
+done

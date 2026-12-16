@@ -1,0 +1,1 @@
+dec int16 global = 1;|func int16 main() do|return 0;|done|

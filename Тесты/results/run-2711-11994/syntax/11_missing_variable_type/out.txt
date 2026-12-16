@@ -1,0 +1,1 @@
+func int16 main() do|dec value = 1;|return 0;|done|

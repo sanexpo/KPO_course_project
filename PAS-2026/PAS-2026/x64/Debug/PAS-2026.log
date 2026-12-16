@@ -1,0 +1,18 @@
+﻿  stdafx.cpp
+  Error.cpp
+  FST.cpp
+  GRB.cpp
+  In.cpp
+  IT.cpp
+  Lex.cpp
+  Log.cpp
+  LT.cpp
+  MFST.cpp
+E:\пи\2 курс\курсовая кпо\PAS-2026\PAS-2026\MFST.cpp(241,72): warning C4267: =: преобразование из "size_t" в "short"; возможна потеря данных
+  (компиляция исходного файла "/MFST.cpp")
+  
+  Out.cpp
+  Parm.cpp
+  PAS-2026.cpp
+  Создание кода...
+  PAS-2026.vcxproj -> E:\пи\2 курс\курсовая кпо\PAS-2026\x64\Debug\PAS-2026.exe

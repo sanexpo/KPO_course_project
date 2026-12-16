@@ -1,0 +1,7 @@
+func int16 identity(int16 value) do
+    return value;
+done
+
+func int16 main() do
+    return 0;
+done

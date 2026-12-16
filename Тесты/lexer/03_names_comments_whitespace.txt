@@ -1,0 +1,10 @@
+
+// комментарий перед программой
+func int16 main() do
+	dec    int16    Count_2 = 1; // комментарий после инструкции
+    dec int16 count_2 = 2;
+
+    dec int16 LongIdentifier001 = 3;
+    print["Два  пробела // внутри строки", Count_2, count_2, LongIdentifier001];
+    return 0;
+done

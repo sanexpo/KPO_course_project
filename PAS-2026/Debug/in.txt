@@ -1,0 +1,43 @@
+func int16 sum(dec int16 a, dec int16 b) do
+    return a + b;
+done
+
+func int16 main() do
+    dec int16 x = 0;
+    dec int16 result = 0;
+    dec bool flag = t;
+    dec string str1 = "Hello, ";
+    dec string str2 = "PAS-2026";
+    dec string mark = "!";
+    dec string joined = "none";
+
+    print["Введите число: "];
+    read[x];
+
+    result = sum(x, 3) + 1;
+    print["Сумма: ", result, "\n"];
+
+    result = result shl 1;
+    print["Сдвиг влево: ", result, "\n"];
+    result = result shr 1;
+    print["Сдвиг вправо: ", result, "\n"];
+
+    joined = str_concat(str1, str2);
+    joined = str_concat(joined, mark);
+    print["Результат конкатенации: ", joined, "\n"];
+    dec int16 cmp = str_compare(str1, str2);
+
+    is (cmp != 0 and not (x == 0)) do
+        print["Строки различаются\n"];
+    done otherwise do
+        print["Строки равны x или 0\n"];
+    done
+
+    is (flag == t or cmp == 0) do
+        print["Флаг истина\n"];
+    done otherwise do
+        print["Флаг ложь\n"];
+    done
+
+    return 0;
+done

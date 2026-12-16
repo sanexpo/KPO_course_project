@@ -1,0 +1,7 @@
+func int16 main() do
+    dec int16 value = 2;
+    is (f) do
+        value = 0;
+    done
+    return 10 / value;
+done
